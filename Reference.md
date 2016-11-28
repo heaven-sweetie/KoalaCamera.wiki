@@ -1,0 +1,2 @@
+*     [Saving a Processed Photo to the Photo Library
+](https://developer.apple.com/library/prerelease/content/documentation/AudioVideo/Conceptual/PhotoCaptureGuide/index.html#//apple_ref/doc/uid/TP40017511-CH1-DontLinkElementID_19)
